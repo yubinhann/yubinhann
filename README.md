@@ -5,7 +5,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F8C8DC&center=true&vCenter=true&width=620&lines=Building+reliable+%26+scalable+backend+systems;Passionate+about+clean+architecture+%26+data;Turning+complex+problems+into+simple+backend+solutions)](https://git.io/typing-svg)
 
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ybh961121@gmail.com)
+[![Velog](https://img.shields.io/badge/Velog-1EBC8F?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@yubniii/posts) [![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ybh961121@gmail.com)
 
 </div>
 
